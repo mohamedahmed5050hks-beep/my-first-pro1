@@ -19,6 +19,7 @@
                 <ul class="nav-links">
                     <li><a href="#home">الرئيسية</a></li>
                     <li><a href="#about">عن الصيدلية</a></li>
+                    <li><a href="#products">الأدوية</a></li>
                     <li><a href="#contact">التواصل</a></li>
                 </ul>
             </div>
@@ -105,6 +106,22 @@
         </div>
     </section>
 
+    <!-- Products/Medicines Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>منتجاتنا</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterProducts('all')">الكل</button>
+                <button class="filter-btn" onclick="filterProducts('medicines')">أدوية</button>
+                <button class="filter-btn" onclick="filterProducts('vitamins')">فيتامينات</button>
+                <button class="filter-btn" onclick="filterProducts('care')">عناية</button>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here -->
+            </div>
+        </div>
+    </section>
+
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
@@ -168,6 +185,7 @@
                     <ul>
                         <li><a href="#home">الرئيسية</a></li>
                         <li><a href="#about">عن الصيدلية</a></li>
+                        <li><a href="#products">الأدوية</a></li>
                         <li><a href="#contact">التواصل</a></li>
                     </ul>
                 </div>
