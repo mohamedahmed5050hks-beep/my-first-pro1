@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيدلية الرافعي - Pharmacy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="logo-icon">💊</div>
+                    <span class="logo-text">صيدلية الرافعي</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#about">عن الصيدلية</a></li>
+                    <li><a href="#contact">التواصل</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>أهلاً بك في صيدلية الرافعي</h1>
+            <p>الخدمات الصيدلانية المتقدمة والرعاية الصحية الموثوقة</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="orderWhatsApp()">
+                    <i class="fab fa-whatsapp"></i> اطلب الآن عبر واتس
+                </button>
+                <button class="btn btn-secondary" onclick="showQRCode()">
+                    <i class="fas fa-qrcode"></i> QR Code
+                </button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="pharmacy-illustration">
+                <i class="fas fa-pharmacy"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>عن صيدلية الرافعي</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>خدمة موثوقة</h3>
+                    <p>أدوية أصلية وموثوقة من أفضل الشركات العالمية</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-fast-forward"></i>
+                    </div>
+                    <h3>خدمة سريعة</h3>
+                    <p>استقبال سريع وخدمة عملاء استثنائية</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>استشارات متخصصة</h3>
+                    <p>فريق متخصص جاهز لاستشارتك الصحية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2>خدماتنا</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-pills"></i>
+                    <h3>الأدوية</h3>
+                    <p>تشكيلة واسعة من الأدوية والعلاجات</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-syringe"></i>
+                    <h3>الفيتامينات والمكملات</h3>
+                    <p>منتجات صحية طبيعية وآمنة</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>منتجات العناية</h3>
+                    <p>كريمات ومستحضرات العناية بالجسم</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-baby"></i>
+                    <h3>منتجات الأطفال</h3>
+                    <p>منتجات آمنة وموثوقة للأطفال</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>تواصل معنا</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>رقم الهاتف</h3>
+                    <p dir="ltr">01095036553</p>
+                    <a href="tel:+201095036553" class="contact-link">اتصل الآن</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>واتساب</h3>
+                    <p>اطلب منتجاتك عبر الواتساب</p>
+                    <button class="contact-link" onclick="orderWhatsApp()">أرسل رسالة</button>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>العنوان</h3>
+                    <p>منطقة الرابعة<br>مصر للتعمير، الشيراتون</p>
+                    <a href="https://maps.google.com/?q=4th+Zone+New+Cairo+Sheraton" target="_blank" class="contact-link">عرض على الخريطة</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QR Code Modal -->
+    <div id="qrModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeQRCode()">&times;</span>
+            <h2>اطلب عبر QR Code</h2>
+            <p>امسح الـ QR Code التالي للطلب مباشرة عبر الواتساب:</p>
+            <div class="qr-container">
+                <img id="qrImage" src="" alt="QR Code">
+            </div>
+            <button class="btn btn-primary" onclick="downloadQR()">
+                <i class="fas fa-download"></i> تحميل QR Code
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>صيدلية الرافعي</h4>
+                    <p>نحن ملتزمون بتقديم أفضل الخدمات الصيدلانية والرعاية الصحية</p>
+                </div>
+                <div class="footer-section">
+                    <h4>الروابط السريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">عن الصيدلية</a></li>
+                        <li><a href="#contact">التواصل</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>متابعنا على</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 صيدلية الرافعي. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
